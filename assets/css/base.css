@@ -1,0 +1,53 @@
+:root{
+    --white-color:#fff;
+    --black-color:#000;
+    --text-color: #252525;
+    --border-color: #5a5a5a;
+    --primary-color: #fdad00;
+    --header-height: 165px;
+    --navbar-height: 31.5px;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+html{
+    box-sizing: border-box;
+    font-size: 62.5%;
+    line-height: 1.6rem;
+}
+
+body{
+    font-family: "Quicksand", sans-serif;
+    background-color: #fff;
+    color: var(--text-color);
+}
+
+a{
+    text-decoration: none;
+}
+.section__home-1,
+.section__home-2,
+.section__home-3,
+.section__home-4,
+.section__home-5,
+.section__home-6,
+.section__home-7,
+.section__home-8{
+    padding: 20px 0;
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
