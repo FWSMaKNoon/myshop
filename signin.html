@@ -12,13 +12,17 @@
     <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.7.2/css/all.min.css">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script defer src="./assets/js/products.js"></script>
+    <script defer src="./assets/js/script.js"></script>
+    <script defer src="./assets/js/cart.js"></script>
 </head>
 <body>
     <div class="app">
         <header class="header">
-           <div class="header__top">
+            <div class="header__top">
                 <div class="grid wide">
                     <div class="header__navbar">
                         <ul class="header__navbar-list c-0">
@@ -77,98 +81,42 @@
                                         <i class="header__hotline-icon fa-solid fa-phone"></i>
                                     </div>
                                     <div class="text">
-                                        <a href="#"class="header__hotline-number header__hotline-title">0868.457.656</a>
+                                        <a href="./shop.html"class="header__hotline-number header__hotline-title">0868.457.656</a>
                                         <div class="header__hotline-text">Hotline</div>
                                     </div>
                                 </div>
 
                                 <div class="header__hotline-contact header__hotline-contact-cart">
-                                   <a class="icon-link" href="./cart.html">
+                                    <a class="icon-link" href="./cart.html">
                                         <div class="icon">
                                             <i class="header__hotline-icon fa-solid fa-cart-shopping"></i>
                                             <span class="header__hotline-quantity"></span>
                                         </div>
                                     </a>
-                                    <div class="text c-0">
-                                        <a href="#"class="header__hotline-quantity-desk header__hotline-title">(0) Sản phẩm</a>
-                                        <div class="header__hotline-text">Giỏ hàng</div>
+                                    <div class="text c-0 quantity_cart">
+                                       
                                     </div>
 
+                                    <!--Cart-->
                                     <div class="header__hotline-cart">
                                         <ul class="header__cart-list">
                                             <li class="header__cart-item">
-                                                <div class="header__cart-detail">
-                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
-                                                    <div class="header__cart-info">
-                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
-                                                        <div class="header__cart-info-price">690.000đ</div>
-                                                        <div class="header__cart-info-quantity">
-                                                            <button class="quantity-plus">-</button>
-                                                            <input min="1" value="1" type="number" class="input__quantity">
-                                                            <button class="quantity-plus">+</button>
-                                                        </div>
-                                                    </div>
-                                                    <div class="header__cart-close">
-                                                        <a href="#"class="header__cart-close-link" href="">
-                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-
-                                            <li class="header__cart-item ">
-                                                <div class="header__cart-detail">
-                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
-                                                    <div class="header__cart-info">
-                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
-                                                        <div class="header__cart-info-price">690.000đ</div>
-                                                        <div class="header__cart-info-quantity">
-                                                            <button class="quantity-plus">-</button>
-                                                            <input min="1" value="1" type="number" class="input__quantity">
-                                                            <button class="quantity-plus">+</button>
-                                                        </div>
-                                                    </div>
-                                                    <div class="header__cart-close">
-                                                        <a href="#"class="header__cart-close-link" href="">
-                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
-                                                        </a>
-                                                    </div>
-                                                </div>
-                                            </li>
-
-                                            <li class="header__cart-item">
-                                                <div class="header__cart-detail">
-                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
-                                                    <div class="header__cart-info">
-                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
-                                                        <div class="header__cart-info-price">690.000đ</div>
-                                                        <div class="header__cart-info-quantity">
-                                                            <button class="quantity-plus">-</button>
-                                                            <input min="1" value="1" type="number" class="input__quantity">
-                                                            <button class="quantity-plus">+</button>
-                                                        </div>
-                                                    </div>
-                                                    <div class="header__cart-close">
-                                                        <a href="#"class="header__cart-close-link" href="">
-                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
-                                                        </a>
-                                                    </div>
-                                                </div>
+                                                
                                             </li>
                                         </ul>
                                         <div class="header__cart-foot">
                                             <div class="header__cart-foot-total">
                                                 <span class="header__cart-foot-total-text">Tổng thanh toán:</span>
-                                                <p class="header__cart-foot-total-sum">690.000đ</p>
+                                                <p class="header__cart-foot-total-sum"></p>
                                             </div>
-                                            <a href="#"href="" class="header__cart-foot-btn">Tiến hành thanh toán</a>
-                                            <a href="#"href="" class="header__cart-foot-btn">Đi đến giỏ hàng</a>
+                                            <a href="./shop.html" class="header__cart-foot-btn">Tiến hành thanh toán</a>
+                                            <a href="./cart.html" class="header__cart-foot-btn">Đi đến giỏ hàng</a>
                                         </div>
                                     </div>
 
                                 </div>
 
-                                <button class="header__menu-mobile-tablet">
+                                <button id="js-btn-menu" class="header__menu-mobile-tablet">
                                     <i class="header__menu-mobile-tablet-icon fa-solid fa-bars"></i>
                                 </button>
                             </div>
@@ -181,7 +129,7 @@
                 <div class="grid wide">
                     <ul class="header__footer-list">
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link ">
+                            <a href="./shop.html" class="header__footer-item-link ">
                                 <span class="header__footer-item-icon">
                                     <i class="fa-solid fa-bars"></i>
                                 </span>
@@ -189,121 +137,120 @@
                             </a>
                             <ul class="header__footer-sub" style="width: 100%;">
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">KO</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">KO</a>
                                 </li>
                             </ul>
                         </li>
 
                         <li class="header__footer-item">
-                            <a href="./index.html"href="" class="header__footer-item-link">HOME</a>
-                            
+                            <a href="./index.html" class="header__footer-item-link">HOME</a>
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">GIÀY</a>
+                            <a href="./shop.html" class="header__footer-item-link">GIÀY</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">NIKE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">NIKE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">ADIDAS</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">ADIDAS</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">VANS & CONVERSE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">VANS & CONVERSE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">GUUCI & LV</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">GUUCI & LV</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">MLB</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">MLB</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">BALEN</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">BALEN</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">MC QUEEN</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">MC QUEEN</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">NEW BALANCE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">NEW BALANCE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">ASICS & ONITSUKA TIGER</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">ASICS & ONITSUKA TIGER</a>
                                 </li>
                             </ul>
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">ÁO</a>
+                            <a href="./shop.html" class="header__footer-item-link">ÁO</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">T-SHIRT</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">SƠ MI</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">SƠ MI</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">ÁO KHOÁC</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">ÁO KHOÁC</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">POLO</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">POLO</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">SWEATER</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">SWEATER</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">HOODIE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">HOODIE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">JACKET</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">JACKET</a>
                                 </li>
                             </ul>
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">BEYOURSELF</a>
+                            <a href="./shop.html" class="header__footer-item-link">BEYOURSELF</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">T-SHIRT</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">POLO</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">POLO</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">QUẦN</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">QUẦN</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">HOODIE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">HOODIE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">VARSITY</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">VARSITY</a>
                                 </li>
                             </ul>
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">DÉP</a>
+                            <a href="./shop.html" class="header__footer-item-link">DÉP</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">ADIDAS</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">ADIDAS</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">NIKE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">NIKE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">NEW BALANCE</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">NEW BALANCE</a>
                                 </li>
                                 <li class="header__footer-sub-item">
-                                    <a href="#"href="" class="header__footer-sub-item-link">MLB</a>
+                                    <a href="./shop.html" class="header__footer-sub-item-link">MLB</a>
                                 </li>
                             </ul>
                         </li>
 
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link">TIN TỨC</a>
+                            <a href="./shop.html" class="header__footer-item-link">TIN TỨC</a>
                         </li>
 
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link">GIỚI THIỆU</a>
+                            <a href="./shop.html" class="header__footer-item-link">GIỚI THIỆU</a>
                         </li>
                     </ul>
                 </div>
@@ -520,6 +467,122 @@
                 </section>
             </div>
         </footer>
+
+        <div class="menu-mobie-tablet c-0 l-0 m-0">
+        <div class="container">
+            <div class="menu-mobie-tablet__header">
+                <div class="menu-mobie-tablet__header-logo">
+                    <img class="menu-mobie-tablet__header-logo-img" src="./assets/img/logo3.png" alt="">
+                </div>
+            </div>  
+            <div class="menu-mobie-tablet__search">
+                <input type="text" class="menu-mobie-tablet__search-input">
+                <button class="menu-mobie-tablet__search-btn">
+                    <i class="menu-mobie-tablet__search-btn-icon fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <div class="main">
+                <ul class="menu-mobie-tablet__list">
+                    <li class="menu-mobie-tablet__item">
+                        <a href="#"href="" class="menu-mobie-tablet__item-link">Home</a>
+                    </li>
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">GIÀY</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">ÁO</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">BEYOURSELF</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">DÉP</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+     <!--Menu Mobile Tablet-->
+    <div id="js-menu-mobile-tablet" class="menu-mobile-tablet">
+        <div class="container js-container">
+            <div class="menu-mobile-tablet__header">
+                <div class="menu-mobile-tablet__header-logo">
+                    <img class="menu-mobile-tablet__header-logo-img" src="./assets/img/logo3.png" alt="">
+                </div>
+            </div>  
+            <div class="menu-mobile-tablet__search">
+                <input type="text" class="menu-mobile-tablet__search-input">
+                <button class="menu-mobile-tablet__search-btn">
+                    <i class="menu-mobile-tablet__search-btn-icon fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <div class="main">
+                <ul class="menu-mobile-tablet__list">
+                    <li class="menu-mobile-tablet__item">
+                        <a href="./index.html" class="menu-mobile-tablet__item-link">Home</a>
+                    </li>
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">GIÀY</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">ÁO</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">BEYOURSELF</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">DÉP</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
     </div>
     <div class="menu-mobie-tablet c-0 l-0 m-0">
         <div class="container">

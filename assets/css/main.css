@@ -1148,6 +1148,12 @@ input::-webkit-inner-spin-button {
     font-size: 1.4rem;
 }
 
+.cart-items p{
+    font-size: 1.6rem;
+    padding: 10px 0;
+    text-align: center;
+}
+
 .cart-item :is(.price, .quantity, .total-price){
     font-size: 1.5rem;
     flex: 1;
