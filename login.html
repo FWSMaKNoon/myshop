@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/grid.css">
+    <link rel="stylesheet" href="./assets/css/reponsive.css">
+
+    <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.7.2/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header__top">
+                <div class="grid wide">
+                    <div class="header__navbar">
+                        <ul class="header__navbar-list c-0">
+                            <li class="header__navbar-item">
+                                Mở cửa: 8:30 - 22h00, thứ 2 - CN hàng tuần
+                            </li>
+                        </ul>
+        
+                        <ul class="header__navbar-list header__navbar-list-info">
+                            <li class=" header__navbar-item header__navbar-user header__navbar--has-hover">
+                                <div href="" class="header__navbar-item-link">
+                                    <i class="header__navbar-icon fa-solid fa-user"></i>
+                                    <a href="./shop.html"class="header__navbar-item-link header__navbar-item-link-disable" href="">Tài khoản</a>
+                                </div>
+                                
+                                <ul class="header__navbar-user-menu">
+                                    <li class="header__navbar-user-item">
+                                        <a href="./login.html" class="header__navbar-user-link" href="">Đăng nhập</a>
+                                    </li>
+
+                                    <li class="header__navbar-user-item">
+                                        <a href="./signin.html" class="header__navbar-user-link" href="">Đăng ký</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            
+                            <li class="header__navbar-item header__navbar--has-hover">
+                                <a href="./shop.html" class="header__navbar-item-link">
+                                    <i class="header__navbar-icon fa-solid fa-location-dot"></i>
+                                    Hệ thống cửa hàng
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header_main">
+                <div class="grid wide">
+                    <div class="header-with-search">
+                        <div class="header__logo">
+                        <img class="header__logo-img" src="./assets/img/logo3.png" alt="">
+                        </div>
+        
+                        <div class="header__search hide-on-mobile-tablet">
+                            <input type="text" class="header__search-input">
+                            <button class="header__search-btn">
+                                <i class="header__search-btn-icon fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+        
+                        <div class="header__hotline">
+                            <div class="test">
+                                <div class="header__hotline-contact hide-on-mobile-tablet">
+                                    <div class="icon">
+                                        <i class="header__hotline-icon fa-solid fa-phone"></i>
+                                    </div>
+                                    <div class="text">
+                                        <a href="#"class="header__hotline-number header__hotline-title">0868.457.656</a>
+                                        <div class="header__hotline-text">Hotline</div>
+                                    </div>
+                                </div>
+
+                                <div class="header__hotline-contact header__hotline-contact-cart">
+                                    <div class="icon">
+                                        <i class="header__hotline-icon fa-solid fa-cart-shopping"></i>
+                                        <span class="header__hotline-quantity"></span>
+                                    </div>
+                                    <div class="text c-0">
+                                        <a href="#"class="header__hotline-quantity-desk header__hotline-title">(0) Sản phẩm</a>
+                                        <div class="header__hotline-text">Giỏ hàng</div>
+                                    </div>
+
+                                    <div class="header__hotline-cart">
+                                        <ul class="header__cart-list">
+                                            <li class="header__cart-item">
+                                                <div class="header__cart-detail">
+                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
+                                                    <div class="header__cart-info">
+                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
+                                                        <div class="header__cart-info-price">690.000đ</div>
+                                                        <div class="header__cart-info-quantity">
+                                                            <button class="quantity-plus">-</button>
+                                                            <input min="1" value="1" type="number" class="input__quantity">
+                                                            <button class="quantity-plus">+</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="header__cart-close">
+                                                        <a href="#"class="header__cart-close-link" href="">
+                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </li>
+
+                                            <li class="header__cart-item ">
+                                                <div class="header__cart-detail">
+                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
+                                                    <div class="header__cart-info">
+                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
+                                                        <div class="header__cart-info-price">690.000đ</div>
+                                                        <div class="header__cart-info-quantity">
+                                                            <button class="quantity-plus">-</button>
+                                                            <input min="1" value="1" type="number" class="input__quantity">
+                                                            <button class="quantity-plus">+</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="header__cart-close">
+                                                        <a href="#"class="header__cart-close-link" href="">
+                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </li>
+
+                                            <li class="header__cart-item">
+                                                <div class="header__cart-detail">
+                                                    <a href="#"class="header__cart-img-link" href=""><img class="header__cart-img" src="./assets/img/product/SPS011.jpg" alt=""></a>
+                                                    <div class="header__cart-info">
+                                                        <a href="#"href="" class="header__cart-info-link">GAZELE 01</a>
+                                                        <div class="header__cart-info-price">690.000đ</div>
+                                                        <div class="header__cart-info-quantity">
+                                                            <button class="quantity-plus">-</button>
+                                                            <input min="1" value="1" type="number" class="input__quantity">
+                                                            <button class="quantity-plus">+</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="header__cart-close">
+                                                        <a href="#"class="header__cart-close-link" href="">
+                                                            <i class="header__cart-close-icon fa-solid fa-xmark"></i>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                        <div class="header__cart-foot">
+                                            <div class="header__cart-foot-total">
+                                                <span class="header__cart-foot-total-text">Tổng thanh toán:</span>
+                                                <p class="header__cart-foot-total-sum">690.000đ</p>
+                                            </div>
+                                            <a href="#"href="" class="header__cart-foot-btn">Tiến hành thanh toán</a>
+                                            <a href="#"href="" class="header__cart-foot-btn">Đi đến giỏ hàng</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <button class="header__menu-mobile-tablet">
+                                    <i class="header__menu-mobile-tablet-icon fa-solid fa-bars"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header__footer hide-on-mobile-tablet">
+                <div class="grid wide">
+                    <ul class="header__footer-list">
+                        <li class="header__footer-item">
+                            <a href="#"href="" class="header__footer-item-link ">
+                                <span class="header__footer-item-icon">
+                                    <i class="fa-solid fa-bars"></i>
+                                </span>
+                                Danh mục sản phẩm
+                            </a>
+                            <ul class="header__footer-sub" style="width: 100%;">
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">KO</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="header__footer-item">
+                            <a href="./index.html"href="" class="header__footer-item-link">HOME</a>
+                            
+                        </li>
+
+                        <li class="header__footer-item header__footer-item-has-hover">
+                            <a href="#"href="" class="header__footer-item-link">GIÀY</a>
+                            <ul class="header__footer-sub">
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">NIKE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">ADIDAS</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">VANS & CONVERSE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">GUUCI & LV</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">MLB</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">BALEN</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">MC QUEEN</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">NEW BALANCE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">ASICS & ONITSUKA TIGER</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="header__footer-item header__footer-item-has-hover">
+                            <a href="#"href="" class="header__footer-item-link">ÁO</a>
+                            <ul class="header__footer-sub">
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">SƠ MI</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">ÁO KHOÁC</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">POLO</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">SWEATER</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">HOODIE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">JACKET</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="header__footer-item header__footer-item-has-hover">
+                            <a href="#"href="" class="header__footer-item-link">BEYOURSELF</a>
+                            <ul class="header__footer-sub">
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">POLO</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">QUẦN</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">HOODIE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">VARSITY</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="header__footer-item header__footer-item-has-hover">
+                            <a href="#"href="" class="header__footer-item-link">DÉP</a>
+                            <ul class="header__footer-sub">
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">ADIDAS</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">NIKE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">NEW BALANCE</a>
+                                </li>
+                                <li class="header__footer-sub-item">
+                                    <a href="#"href="" class="header__footer-sub-item-link">MLB</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="header__footer-item">
+                            <a href="#"href="" class="header__footer-item-link">TIN TỨC</a>
+                        </li>
+
+                        <li class="header__footer-item">
+                            <a href="#"href="" class="header__footer-item-link">GIỚI THIỆU</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <div class="bread-crumb">
+            <div class="grid wide">
+                <div class="row">
+                    <div class="col l-12">
+                        <ul class="bread-crumb__list">
+                            <li class="bread-crumb__item">
+                                <a href="#"href="" class="bread-crumb__item-link">Home</a>
+                                <i class="fa-solid fa-angle-right"></i>
+                            </li>
+                            <li class="bread-crumb__item">
+                                <a href="#"href="" class="bread-crumb__item-link">Đăng nhập tài khoản</a>
+                            </li>
+                           
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="product__list">
+            <div class="grid wide">
+                <div class="row app_login">
+                    <div class="col l-12">
+                        <div class="row">
+                            <div class="col l-6">
+                                <div class="home__user">
+                                    <h4 class="home__user-heading">ĐĂNG NHẬP</h4>
+                                    <div class="form-login">
+                                        <form class="home__user-account">
+                                            <label for="" class="home__user-label">Email</label>
+                                            <input type="text" class="home__user-input">
+                                        </form>
+                                    </div>
+                                    <div class="form-login">
+                                        <form class="home__user-account">
+                                            <label for="" class="home__user-label">Mật khẩu</label>
+                                            <input type="password" class="home__user-input">
+                                        </form>
+                                    </div>
+                                </div>
+                                <button class="home__user-btn">Đăng nhập</button>
+                                <a href="./signin.html" class="home__user-link">Đăng ký</a>
+                            </div>
+                            <div class="col l-6">
+                                <h4 class="home__user-heading">QUÊN MẬT KHẨU</h4>
+                                <form action="" class="row">
+                                    <div class="col l-6">
+                                        <div class="form-ground">
+                                            <label for="" class="home__user-label">Email</label>
+                                            <input type="text" class="home__user-input">
+                                        </div>
+                                    </div>
+                                    <div class="col l-3">
+                                        <div class="form-ground">
+                                            <label for="" class="home__user-label">Mã xác nhận</label>
+                                            <input type="text" class="home__user-input">
+                                        </div>
+                                    </div>
+                                    <div class="col l-3">
+                                        <div class="form-ground">
+                                            <div class="home__user-get_verify_code">Lấy Mã</div>
+                                            </div>
+                                    </div>
+                                    <div class="col l-12">
+                                        <div class="form-ground">
+                                            <label for="" class="home__user-label">Mật khẩu mới</label>
+                                            <input type="password" class="home__user-input">
+                                        </div>
+                                    </div>
+                                    <div class="col l-12">
+                                        <button class="home__user-btn">Đổi mật khẩu</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer-shop">
+            <div class="footer__content">
+                <section class="section-service l-0 m-0 c-0">
+                    <div class="grid wide">
+                        <div class="row">
+                            <div class="col l-3 m-3 c-6">
+                                <div class="section-servie__info">
+                                    <h4 class="section-service__heading">Dịch vụ hàng đầu</h4>
+                                    <p class="section-service__text">Chất lượng được đặt lên hàng đầu</p>
+                                </div>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <div class="section-servie__info">
+                                    <h4 class="section-service__heading">Chất lượng tuyệt đối 100%</h4>
+                                    <p class="section-service__text">Cam kết sản phẩm chính hãng</p>
+                                </div>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <div class="section-servie__info">
+                                    <h4 class="section-service__heading">Tích điểm đổi quà</h4>
+                                    <p class="section-service__text">Tích điểm để hưởng ưu đãi và quà tặng từ KO STORE</p>
+                                </div>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <div class="section-servie__info">
+                                    <h4 class="section-service__heading">Thanh toán dễ dàng</h4>
+                                    <p class="section-service__text">Thanh toán từ xa cực kì dễ dàng và tiện lợi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+
+                <section class="section-navi">
+                    <div class="grid wide">
+                        <div class="row">
+                            <div class="col l-3 m-3 c-6">
+                                <h3 class="section-navi__heading">GIỚI THIỆU</h3>
+                                <ul class="section-navi__list">
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Trang chủ
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Giới thiệu
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Sản phẩm
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <h3 class="section-navi__heading">CHÍNH SÁCH</h3>
+                                <ul class="section-navi__list">
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Chính sách bảo mật
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Chính sách vận chuyển
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Chính sách đổi trả, bảo hành
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Quy định sử dụng
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <h3 class="section-navi__heading">HỖ TRỢ KHÁCH HÀNG</h3>
+                                <ul class="section-navi__list">
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Kiểm tra đơn hàng
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Đăng nhập
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Đăng ký
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            Giỏ hàng
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col l-3 m-3 c-6">
+                                <h3 class="section-navi__heading">LIÊN HỆ</h3>
+                                <ul class="section-navi__list">
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            MST: 0123123123
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            <strong>STORE 1</strong>: 1845 Nguyễn Ái Quốc, P. Tân Tiến, Biên Hòa, Đồng Nai.
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            <strong>STORE 2</strong>: 450 Phan Văn Thuận, P. Trung Dũng, Biên Hòa, Đồng Nai.
+                                        </a>
+                                    </li>
+                                    <li class="section-navi__item">
+                                        <a href="#"href="" class="section-nav__link">
+                                            <strong>Điện thoại</strong>: 0964.345.435
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section-extras">
+
+                </section>
+            </div>
+        </footer>
+    </div>
+    <div class="menu-mobie-tablet c-0 l-0 m-0">
+        <div class="container">
+            <div class="menu-mobie-tablet__header">
+                <div class="menu-mobie-tablet__header-logo">
+                    <img class="menu-mobie-tablet__header-logo-img" src="./assets/img/logo3.png" alt="">
+                </div>
+            </div>  
+            <div class="menu-mobie-tablet__search">
+                <input type="text" class="menu-mobie-tablet__search-input">
+                <button class="menu-mobie-tablet__search-btn">
+                    <i class="menu-mobie-tablet__search-btn-icon fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <div class="main">
+                <ul class="menu-mobie-tablet__list">
+                    <li class="menu-mobie-tablet__item">
+                        <a href="#"href="" class="menu-mobie-tablet__item-link">Home</a>
+                    </li>
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">GIÀY</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">ÁO</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">BEYOURSELF</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobie-tablet__item menu-mobie-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="#"href="" class="menu-mobie-tablet__item-link">DÉP</a>
+                        </div>
+                        <div class="menu-mobie-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

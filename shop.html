@@ -17,6 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
 </head>
 <body>
     <div class="app">
@@ -34,22 +35,22 @@
                             <li class=" header__navbar-item header__navbar-user header__navbar--has-hover">
                                 <div href="" class="header__navbar-item-link">
                                     <i class="header__navbar-icon fa-solid fa-user"></i>
-                                    <a href="#"class="header__navbar-item-link header__navbar-item-link-disable" href="">Tài khoản</a>
+                                    <a href="./login.html"class="header__navbar-item-link header__navbar-item-link-disable" href="">Tài khoản</a>
                                 </div>
                                 
                                 <ul class="header__navbar-user-menu">
                                     <li class="header__navbar-user-item">
-                                        Đăng nhập
+                                        <a href="./login.html" class="header__navbar-user-link" href="">Đăng nhập</a>
                                     </li>
 
                                     <li class="header__navbar-user-item">
-                                        Đăng ký
+                                        <a href="./signin.html" class="header__navbar-user-link" href="">Đăng ký</a>
                                     </li>
                                 </ul>
                             </li>
                             
                             <li class="header__navbar-item header__navbar--has-hover">
-                                <a href="#"href="" class="header__navbar-item-link">
+                                <a href="./shop.html" class="header__navbar-item-link">
                                     <i class="header__navbar-icon fa-solid fa-location-dot"></i>
                                     Hệ thống cửa hàng
                                 </a>
@@ -86,10 +87,12 @@
                                 </div>
 
                                 <div class="header__hotline-contact header__hotline-contact-cart">
-                                    <div class="icon">
-                                        <i class="header__hotline-icon fa-solid fa-cart-shopping"></i>
-                                        <span class="header__hotline-quantity"></span>
-                                    </div>
+                                    <a class="icon-link" href="./cart.html">
+                                        <div class="icon">
+                                            <i class="header__hotline-icon fa-solid fa-cart-shopping"></i>
+                                            <span class="header__hotline-quantity"></span>
+                                        </div>
+                                    </a>
                                     <div class="text c-0">
                                         <a href="#"class="header__hotline-quantity-desk header__hotline-title">(0) Sản phẩm</a>
                                         <div class="header__hotline-text">Giỏ hàng</div>
@@ -169,7 +172,7 @@
 
                                 </div>
 
-                                <button class="header__menu-mobile-tablet">
+                                <button id="js-btn-menu" class="header__menu-mobile-tablet">
                                     <i class="header__menu-mobile-tablet-icon fa-solid fa-bars"></i>
                                 </button>
                             </div>
@@ -182,7 +185,7 @@
                 <div class="grid wide">
                     <ul class="header__footer-list">
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link ">
+                            <a href="./shop.html"href="" class="header__footer-item-link ">
                                 <span class="header__footer-item-icon">
                                     <i class="fa-solid fa-bars"></i>
                                 </span>
@@ -201,7 +204,7 @@
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">GIÀY</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">GIÀY</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
                                     <a href="#"href="" class="header__footer-sub-item-link">NIKE</a>
@@ -234,7 +237,7 @@
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">ÁO</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">ÁO</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
                                     <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
@@ -261,7 +264,7 @@
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">BEYOURSELF</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">BEYOURSELF</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
                                     <a href="#"href="" class="header__footer-sub-item-link">T-SHIRT</a>
@@ -282,7 +285,7 @@
                         </li>
 
                         <li class="header__footer-item header__footer-item-has-hover">
-                            <a href="#"href="" class="header__footer-item-link">DÉP</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">DÉP</a>
                             <ul class="header__footer-sub">
                                 <li class="header__footer-sub-item">
                                     <a href="#"href="" class="header__footer-sub-item-link">ADIDAS</a>
@@ -300,11 +303,11 @@
                         </li>
 
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link">TIN TỨC</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">TIN TỨC</a>
                         </li>
 
                         <li class="header__footer-item">
-                            <a href="#"href="" class="header__footer-item-link">GIỚI THIỆU</a>
+                            <a href="./shop.html"href="" class="header__footer-item-link">GIỚI THIỆU</a>
                         </li>
                     </ul>
                 </div>
@@ -317,7 +320,7 @@
                     <div class="col l-12">
                         <ul class="bread-crumb__list">
                             <li class="bread-crumb__item">
-                                <a href="#"href="" class="bread-crumb__item-link">Home</a>
+                                <a href="./index.html"href="" class="bread-crumb__item-link">Home</a>
                                 <i class="fa-solid fa-angle-right"></i>
                             </li>
                             <li class="bread-crumb__item">
@@ -455,124 +458,7 @@
                         </div>
                         <div class="home-product">
                             <div class="row">
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="col l-3 c-6">
-                                    <a href="#"class="section-product-item">
-                                        <div class="section-product-item__img" style="background-image: url(https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmfpfdj7kw67b6@resize_w450_nl.webp);"></div>
-                                        <div class="section-product-item__info">
-                                            <div class="section-product-item__name">GAZELE 04</div>
-                                            <div class="section-product-item__price">
-                                                <span class="section-product-item__price-curent">690,000đ</span>
-                                                <span class="section-product-item__price-old">690,000đ</span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-
-
+                                
                             </div>
                         </div>
 
@@ -799,5 +685,131 @@
             </div>
         </div>
     </div>
+     <!--Menu Mobile Tablet-->
+    <div id="js-menu-mobile-tablet" class="menu-mobile-tablet">
+        <div class="container js-container">
+            <div class="menu-mobile-tablet__header">
+                <div class="menu-mobile-tablet__header-logo">
+                    <img class="menu-mobile-tablet__header-logo-img" src="./assets/img/logo3.png" alt="">
+                </div>
+            </div>  
+            <div class="menu-mobile-tablet__search">
+                <input type="text" class="menu-mobile-tablet__search-input">
+                <button class="menu-mobile-tablet__search-btn">
+                    <i class="menu-mobile-tablet__search-btn-icon fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <div class="main">
+                <ul class="menu-mobile-tablet__list">
+                    <li class="menu-mobile-tablet__item">
+                        <a href="./index.html" class="menu-mobile-tablet__item-link">Home</a>
+                    </li>
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">GIÀY</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">ÁO</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">BEYOURSELF</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+
+                    <li class="menu-mobile-tablet__item menu-mobile-tablet__item--has-child">
+                        <div class="parent-item">
+                            <a href="./shop.html" class="menu-mobile-tablet__item-link">DÉP</a>
+                        </div>
+                        <div class="menu-mobile-tablet__item-icon">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script defer src="./assets/js/products.js"></script>
+    <script>
+        const productContainer=document.querySelector('.home-product .row');
+        document.addEventListener('DOMContentLoaded',()=>{
+            if(productContainer){
+                displayProduct();
+            }else{
+                console.log("ERORR: Không có sản phẩm");
+            }
+            
+            function displayProduct() {
+                products.forEach(product => {
+                    const productCard = document.createElement('div');
+                    productCard.classList.add(...'col l-3 c-6 m-4'.split(' '));
+
+                    productCard.innerHTML = `
+                        <a href="./detail.html" class="section-product-item">
+                            <div class="section-product-item__img" style="background-image: url(${product.colors[0].mainImage})"></div>
+                            <div class="section-product-item__info">
+                                <div class="section-product-item__name">${product.title}</div>
+                                <div class="section-product-item__price">
+                                    <span class="section-product-item__price-curent">${product.price}</span>
+                                    <span class="section-product-item__price-old">${product.price}</span>
+                                </div>
+                            </div>
+                        </a>
+                    `;
+
+                    productContainer.appendChild(productCard);
+
+                    // Gán sự kiện click cho đúng phần tử ảnh vừa tạo (trong productCard)
+                    const imgBox = productCard.querySelector('.section-product-item__img');
+                    imgBox.addEventListener('click', () => {
+                        sessionStorage.setItem('selectedProduct', JSON.stringify(product));
+                        window.location.href = "detail.html";
+                    });
+                });
+            }
+
+        })
+
+
+        /*Menu*/
+        const btnMenu = document.getElementById('js-btn-menu');
+        const menuShow = document.getElementById('js-menu-mobile-tablet');
+        const menuContainer = document.querySelector('.js-container');
+
+        function openMenu(){
+            menuShow.classList.add('open-menu');
+        }
+
+        function closeMenu(){
+            menuShow.classList.remove('open-menu')
+        }
+
+        btnMenu.addEventListener('click',()=>{
+            openMenu();
+        })
+
+        menuShow.addEventListener('click',()=>{
+            closeMenu();
+        })
+
+        menuContainer.addEventListener('click',()=>{
+            event.stopPropagation();
+        })
+
+    </script>
 </body>
 </html>

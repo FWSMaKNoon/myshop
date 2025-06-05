@@ -51,3 +51,10 @@ a{
     }
 }
 
+input, button, select, option {
+    font-family: "Quicksand", sans-serif;
+}
+
+.d-block{
+    display: block;
+}
