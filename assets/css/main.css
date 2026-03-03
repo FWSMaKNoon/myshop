@@ -549,8 +549,6 @@ input::-webkit-inner-spin-button {
 }
 
 /*Title*/
-
-
 .section__home-2-product{
     margin-top: 15px;
 }
@@ -758,10 +756,6 @@ input::-webkit-inner-spin-button {
     padding: 0;
     margin: 0;
     list-style: none;
-}
-
-.bread-crumb__item{
-   
 }
 
 .bread-crumb__item-link{
